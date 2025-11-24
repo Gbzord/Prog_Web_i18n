@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title th:text="#{app.title}"></title>
+</head>
+<body>
+
+    <h1 th:text="#{welcome.message}">Default Welcome Message</h1> 
+
+    <p th:text="#{welcome.message.placeholder('Usuário Teste')}"></p>
+
+    <hr/>
+    
+    <h2>Selecione o Idioma</h2>
+    <p>
+        <a th:href="@{/(lang=pt)}" th:text="#{language.pt}"></a> |
+        <a th:href="@{/(lang=en)}" th:text="#{language.en}"></a> |
+        <a th:href="@{/(lang=es)}" th:text="#{language.es}"></a>
+    </p>
+
+</body>
+</html>
