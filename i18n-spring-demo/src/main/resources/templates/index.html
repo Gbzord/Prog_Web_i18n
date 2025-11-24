@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title th:text="#{app.title}">Default Title</title>
+
+    <style>
+        /* Estilo básico do corpo */
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #f4f4f9;
+            color: #333;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+        }
+
+        /* Container principal para centralizar o conteúdo */
+        .container {
+            background-color: #fff;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            max-width: 600px;
+            width: 90%;
+            margin-top: 50px;
+        }
+
+        /* Estilo do título principal */
+        h1 {
+            color: #4CAF50; /* Verde vibrante */
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        /* Estilo do subtítulo (Mudar Idioma) */
+        h2 {
+            color: #555;
+            font-size: 1.2em;
+            margin-top: 25px;
+            border-bottom: 2px solid #eee;
+            padding-bottom: 5px;
+            display: inline-block;
+        }
+
+        /* Estilização da seção de links de idioma */
+        .language-selector {
+            margin-top: 20px;
+            padding: 15px;
+            background-color: #e0f7e0; /* Fundo suave para destaque */
+            border-radius: 8px;
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+        }
+
+        /* Estilo dos links */
+        a {
+            color: #007BFF;
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.3s ease;
+            padding: 5px 10px;
+            border: 1px solid transparent;
+            border-radius: 5px;
+        }
+
+        a:hover {
+            color: #0056b3;
+            background-color: #d1e7ff;
+            border-color: #007BFF;
+        }
+
+        /* Esconde a linha horizontal, já que usamos box-shadow e fundos */
+        hr {
+            display: none;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <h1 th:text="#{welcome.message('Spring')}">Hello, Spring!</h1>
+
+    <hr/>
+
+    <h2>Mudar Idioma:</h2>
+
+    <div class="language-selector">
+        <a th:href="@{/(lang=pt)}">Português (PT)</a>
+        <a th:href="@{/(lang=en)}">English (EUA)</a>
+        <a th:href="@{/(lang=es)}">Espanõl (ESP)</a>
+    </div>
+
+</div>
+
+</body>
+</html>
